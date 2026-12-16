@@ -1,0 +1,81 @@
+<svg width="1605" height="260" viewBox="0 0 1605 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+<defs>
+ <style>
+.branch { stroke-dasharray: 1; stroke-dashoffset: 0; animation: draw 1.5s ease-in-out var(--delay) both, float 3.6s ease-in-out calc(var(--delay) + 1.5s) infinite; }
+.word { animation: arrive 1.5s cubic-bezier(.45, 0, .3, 1) var(--delay) both, float 3.6s ease-in-out calc(var(--delay) + 1.5s) infinite; }
+@keyframes float {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -4px; }
+}
+@keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes arrive {
+  from { opacity: 0; transform: translate(var(--from-x), var(--from-y)); }
+  18% { opacity: 1; }
+  to { opacity: 1; transform: translate(0, 0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .branch, .word { animation: none; }
+}
+
+
+
+
+.ascii-letter {
+  white-space: pre;
+  animation: ascii-cycle 9s step-end var(--delay) infinite both;
+}
+.wordmark-letter {
+  animation: wordmark-cycle 9s step-end var(--delay) infinite both;
+}
+@keyframes ascii-cycle {
+  0%, 86%, 100% { opacity: 1; }
+  14% { opacity: 0; }
+}
+@keyframes wordmark-cycle {
+  0%, 86%, 100% { opacity: 0; }
+  14% { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ascii { display: none; }
+  .wordmark-letter { animation: none; }
+}
+</style>
+</defs>
+
+<path d="M0 7H1605V260H0V7Z" />
+<defs><path  id="shubh-wordmark" d="M135.65 119.3C132.85 118.233 130.117 117.367 127.45 116.7C124.85 116.033 121.883 115.667 118.55 115.6C115.283 115.467 112.383 115.867 109.85 116.8C107.317 117.733 105.017 119.533 102.95 122.2C100.883 124.8 99.5167 128.233 98.85 132.5C98.7167 133.233 101.25 133.467 106.45 133.2C111.65 132.867 116.717 132.5 121.65 132.1C126.583 131.7 129.983 132 131.85 133C138.45 138.867 143.083 144.3 145.75 149.3C147.083 151.7 146.517 155.167 144.05 159.7C140.917 165.367 136.383 169.533 130.45 172.2C119.983 177 108.517 175.233 96.05 166.9C90.9833 163.5 85.8833 159 80.75 153.4L83.75 151.9C87.6167 153.967 90.7167 155.567 93.05 156.7C95.45 157.833 98.45 159 102.05 160.2C105.65 161.333 108.817 161.933 111.55 162C117.883 162.133 123.083 160.6 127.15 157.4C131.217 154.133 133.517 149.733 134.05 144.2C134.117 143.6 131.717 143.7 126.85 144.5C121.983 145.233 117.083 145.9 112.15 146.5C107.217 147.1 103.483 146.633 100.95 145.1C98.2833 142.967 94.1167 138.767 88.45 132.5C86.65 130.3 85.7167 127.933 85.65 125.4C85.5833 122.867 86.4167 120.3 88.15 117.7C89.8833 115.1 92.0167 112.767 94.55 110.7C97.0833 108.633 100.05 106.933 103.45 105.6C106.917 104.267 110.35 103.6 113.75 103.6C114.617 103.6 116.25 104.167 118.65 105.3C121.05 106.367 124.35 108 128.55 110.2C132.817 112.4 135.617 113.833 136.95 114.5L135.65 119.3ZM180.609 109.4L180.709 137.4L213.009 135.6V105.4L227.009 109.4V174.9L213.009 172V144.1L180.709 145.9L180.809 174.9L166.809 172V105.4L180.609 109.4ZM295.227 105.3L309.127 109.4V156.2C309.127 160 306.194 164.1 300.327 168.5C294.461 172.833 288.227 175 281.627 175C277.694 175 272.827 173 267.027 169C261.227 165 255.894 160.3 251.027 154.9C250.961 154.833 250.894 154.3 250.827 153.3C250.761 152.3 250.694 151 250.627 149.4C250.627 147.8 250.594 145.933 250.527 143.8C250.527 141.667 250.527 139.433 250.527 137.1C250.527 134.767 250.527 132.367 250.527 129.9C250.527 127.367 250.527 124.967 250.527 122.7C250.594 120.367 250.627 118.133 250.627 116C250.627 113.867 250.627 112.033 250.627 110.5C250.694 108.967 250.727 107.733 250.727 106.8V105.3C250.727 105.367 251.861 105.733 254.127 106.4C256.461 107.067 258.761 107.733 261.027 108.4L264.527 109.4C264.261 142.867 264.294 159.8 264.627 160.2C267.361 163.133 270.861 164.667 275.127 164.8C279.461 164.867 283.527 163.733 287.327 161.4C291.127 159.067 293.761 156.067 295.227 152.4V105.3ZM346.898 114.4L346.998 136.9C352.131 136.9 356.564 136.267 360.298 135C364.031 133.667 366.764 132.067 368.498 130.2C370.231 128.267 371.498 126.233 372.298 124.1C373.098 121.967 373.364 120.033 373.098 118.3C372.898 116.567 372.431 115.3 371.698 114.5C370.431 113.167 368.398 112.333 365.598 112C362.864 111.6 359.931 111.667 356.798 112.2C353.664 112.667 350.364 113.4 346.898 114.4ZM346.998 141.9L347.098 166.8C358.964 168 367.664 165.967 373.198 160.7C376.798 157.233 378.098 153.333 377.098 149C376.431 146.067 374.764 143.7 372.098 141.9C365.231 144.833 356.864 144.833 346.998 141.9ZM347.098 172.1L333.098 169V105.1C338.631 103.567 345.331 102.733 353.198 102.6C361.131 102.467 365.898 103 367.498 104.2C369.564 105.533 372.331 107.867 375.798 111.2C379.331 114.533 382.098 117.367 384.098 119.7C384.964 121.1 385.398 122.833 385.398 124.9C385.398 126.967 384.664 129.367 383.198 132.1C381.731 134.767 379.764 137.033 377.298 138.9C382.698 142.033 387.098 145.533 390.498 149.4C391.631 150.733 392.064 152.633 391.798 155.1C391.531 157.567 390.498 160.133 388.698 162.8C386.898 165.467 384.164 167.833 380.498 169.9C376.898 171.967 372.331 173.267 366.798 173.8C361.331 174.4 354.764 173.833 347.098 172.1ZM426.331 109.4L426.431 137.4L458.731 135.6V105.4L472.731 109.4V174.9L458.731 172V144.1L426.431 145.9L426.531 174.9L412.531 172V105.4L426.331 109.4Z" fill="white"/><clipPath id="wordmark-letter-0"><rect x="75" y="0" width="78" height="260"/></clipPath><clipPath id="wordmark-letter-1"><rect x="153" y="0" width="83" height="260"/></clipPath><clipPath id="wordmark-letter-2"><rect x="236" y="0" width="86" height="260"/></clipPath><clipPath id="wordmark-letter-3"><rect x="322" y="0" width="79" height="260"/></clipPath><clipPath id="wordmark-letter-4"><rect x="401" y="0" width="82" height="260"/></clipPath></defs>
+<g aria-label="SHUBH" role="img"><g class="ascii" aria-hidden="true" fill="white" font-family="monospace" font-size="14"><text class="ascii-letter" style="--delay: 0ms" xml:space="preserve"><tspan x="84" y="111"> 888 </tspan><tspan x="84" y="122">88  8</tspan><tspan x="84" y="133">88   </tspan><tspan x="84" y="144"> 888 </tspan><tspan x="84" y="155">   88</tspan><tspan x="84" y="166">8  88</tspan><tspan x="84" y="177"> 888 </tspan></text><text class="ascii-letter" style="--delay: 155ms" xml:space="preserve"><tspan x="162" y="111">88 88</tspan><tspan x="162" y="122">88 88</tspan><tspan x="162" y="133">88 88</tspan><tspan x="162" y="144">88888</tspan><tspan x="162" y="155">88 88</tspan><tspan x="162" y="166">88 88</tspan><tspan x="162" y="177">88 88</tspan></text><text class="ascii-letter" style="--delay: 310ms" xml:space="preserve"><tspan x="245" y="111">88 88</tspan><tspan x="245" y="122">88 88</tspan><tspan x="245" y="133">88 88</tspan><tspan x="245" y="144">88 88</tspan><tspan x="245" y="155">88 88</tspan><tspan x="245" y="166">88 88</tspan><tspan x="245" y="177"> 888 </tspan></text><text class="ascii-letter" style="--delay: 465ms" xml:space="preserve"><tspan x="331" y="111">8888 </tspan><tspan x="331" y="122">88 88</tspan><tspan x="331" y="133">88 88</tspan><tspan x="331" y="144">8888 </tspan><tspan x="331" y="155">88 88</tspan><tspan x="331" y="166">88 88</tspan><tspan x="331" y="177">8888 </tspan></text><text class="ascii-letter" style="--delay: 620ms" xml:space="preserve"><tspan x="410" y="111">88 88</tspan><tspan x="410" y="122">88 88</tspan><tspan x="410" y="133">88 88</tspan><tspan x="410" y="144">88888</tspan><tspan x="410" y="155">88 88</tspan><tspan x="410" y="166">88 88</tspan><tspan x="410" y="177">88 88</tspan></text></g><use class="wordmark-letter" href="#shubh-wordmark" clip-path="url(#wordmark-letter-0)" style="--delay: 0ms"/><use class="wordmark-letter" href="#shubh-wordmark" clip-path="url(#wordmark-letter-1)" style="--delay: 155ms"/><use class="wordmark-letter" href="#shubh-wordmark" clip-path="url(#wordmark-letter-2)" style="--delay: 310ms"/><use class="wordmark-letter" href="#shubh-wordmark" clip-path="url(#wordmark-letter-3)" style="--delay: 465ms"/><use class="wordmark-letter" href="#shubh-wordmark" clip-path="url(#wordmark-letter-4)" style="--delay: 620ms"/></g>
+<path d="M108.029 93.9689C108.029 -50.6452 764.873 76.5927 1015.5 37.9995" class="branch" pathLength="1" style="--delay: 0ms" stroke="url(#paint0_linear_209_109)" stroke-width="3" stroke-linecap="round"/>
+<path d="M190 105.5C190 -17 1056.28 147.983 1423 66.9995" class="branch" pathLength="1" style="--delay: 130ms" stroke="url(#paint1_linear_209_109)" stroke-width="3" stroke-linecap="round"/>
+<path d="M447 202C490 283 850 220 1361.5 232" class="branch" pathLength="1" style="--delay: 520ms" stroke="url(#paint2_linear_209_109)" stroke-width="3" stroke-linecap="round"/>
+<path d="M365.5 177C535 222 786.463 165.499 1255 165.5" class="branch" pathLength="1" style="--delay: 390ms" stroke="url(#paint3_linear_209_109)" stroke-width="3" stroke-linecap="round"/>
+<path d="M280 105C305 48 475 89 561 120S817 151 938.5 133.5" class="branch" pathLength="1" style="--delay: 260ms" stroke="url(#paint4_linear_209_109)" stroke-width="3" stroke-linecap="round"/>
+<text class="word" style="--delay: 0ms; --from-x: -918px; --from-y: 48px" x="1026" y="46" fill="white" font-family="Segoe Print, Bradley Hand, cursive" font-size="36" font-style="italic">Small</text>
+<text class="word" style="--delay: 130ms; --from-x: -1243px; --from-y: 34px" x="1433" y="71" fill="white" font-family="Segoe Print, Bradley Hand, cursive" font-size="36" font-style="italic">Hopes</text>
+<text class="word" style="--delay: 260ms; --from-x: -670px; --from-y: -38px" x="950" y="143" fill="white" font-family="Segoe Print, Bradley Hand, cursive" font-size="36" font-style="italic">Untangle</text>
+<text class="word" style="--delay: 390ms; --from-x: -904px; --from-y: -1px" x="1270" y="178" fill="white" font-family="Segoe Print, Bradley Hand, cursive" font-size="36" font-style="italic">Big</text>
+<text class="word" style="--delay: 520ms; --from-x: -925px; --from-y: -40px" x="1372" y="242" fill="white" font-family="Segoe Print, Bradley Hand, cursive" font-size="36" font-style="italic">Hurdles</text>
+<defs>
+<linearGradient id="paint0_linear_209_109" x1="187.662" y1="56.3346" x2="169.51" y2="121.1" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint1_linear_209_109" x1="305" y1="53" x2="190" y2="105" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint2_linear_209_109" x1="565" y1="220" x2="447" y2="202" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint3_linear_209_109" x1="464.832" y1="233.119" x2="388.832" y2="146.352" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint4_linear_209_109" x1="429" y1="95" x2="280" y2="105" gradientUnits="userSpaceOnUse">
+<stop offset="0.378167" stop-color="white"/>
+<stop offset="1" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>
