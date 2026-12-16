@@ -9,7 +9,7 @@
 
 <p align="center">
  <a href="https://github.com/soshubh">
-  <img  width="800px" src="temp/shubh1-updated.svg"/>
+  <img  width="800px" src="temp/shubh1-animated.svg"/>
  </a>
 </p>
 
